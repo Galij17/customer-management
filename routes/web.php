@@ -3,5 +3,7 @@
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
-    return view('welcome');
+    return redirect('/customers');
 });
+
+Route::view('/customers', 'customers.index')->name('web.customers.index');

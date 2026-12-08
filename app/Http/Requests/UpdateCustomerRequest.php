@@ -26,4 +26,4 @@ class UpdateCustomerRequest extends FormRequest
             'address' => ['nullable', 'string'],
         ];
     }
-}
+}   
